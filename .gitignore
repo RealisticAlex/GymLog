@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local configuration (SDK path, etc.)
+local.properties
+
+# Android build outputs & debug files
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep prebuilt database and WebP assets under app/src/main/assets/
+!app/src/main/assets/**
